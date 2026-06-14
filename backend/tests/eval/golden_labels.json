@@ -1,0 +1,278 @@
+{
+  "invoice_001.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 3,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01000",
+    "expected_total": 35980.92,
+    "expected_vendor_name": "Reid-Diaz LLC"
+  },
+  "invoice_002.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 5,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01001",
+    "expected_total": 19529.86,
+    "expected_vendor_name": "Snyder, Campos and Callahan and Sons"
+  },
+  "invoice_003.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 4,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01002",
+    "expected_total": 25336.39,
+    "expected_vendor_name": "Carlson-Mcdonald LLC"
+  },
+  "invoice_004.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 5,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01003",
+    "expected_total": 36519.08,
+    "expected_vendor_name": "Kennedy, Mueller and Aguirre and Sons"
+  },
+  "invoice_005.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 8,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01004",
+    "expected_total": 24220.19,
+    "expected_vendor_name": "Ford LLC Ltd"
+  },
+  "invoice_006.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 3,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01006",
+    "expected_total": 21379.78,
+    "expected_vendor_name": "Brown Inc PLC"
+  },
+  "invoice_007.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 3,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01008",
+    "expected_total": 32803.72,
+    "expected_vendor_name": "Underwood LLC Group"
+  },
+  "invoice_008.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 2,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01009",
+    "expected_total": 2555.26,
+    "expected_vendor_name": "Hickman LLC and Sons"
+  },
+  "invoice_009.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 7,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01011",
+    "expected_total": 42214.91,
+    "expected_vendor_name": "Reid-Diaz LLC"
+  },
+  "invoice_010.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 6,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01012",
+    "expected_total": 18678.58,
+    "expected_vendor_name": "George Group Inc"
+  },
+  "invoice_011.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 4,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01014",
+    "expected_total": 19987.09,
+    "expected_vendor_name": "Jones-Gentry PLC"
+  },
+  "invoice_012.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 4,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01015",
+    "expected_total": 12218.36,
+    "expected_vendor_name": "Anderson Group PLC"
+  },
+  "invoice_013.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 2,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01016",
+    "expected_total": 11714.88,
+    "expected_vendor_name": "Farmer-Ryan PLC"
+  },
+  "invoice_014.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 7,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01018",
+    "expected_total": 67661.66,
+    "expected_vendor_name": "Reid-Diaz LLC"
+  },
+  "invoice_015.pdf": {
+    "category": "clean_match",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 7,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01019",
+    "expected_total": 51909.46,
+    "expected_vendor_name": "Kennedy, Mueller and Aguirre and Sons"
+  },
+  "invoice_016.pdf": {
+    "applied_price_pct": 1.02,
+    "category": "price_variance_within_tolerance",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 7,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01020",
+    "expected_total": 47956.95,
+    "expected_vendor_name": "Dennis Inc PLC"
+  },
+  "invoice_017.pdf": {
+    "applied_price_pct": 1.22,
+    "category": "price_variance_within_tolerance",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 3,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01022",
+    "expected_total": 12385.73,
+    "expected_vendor_name": "George Group Inc"
+  },
+  "invoice_018.pdf": {
+    "applied_price_pct": 1.04,
+    "category": "price_variance_within_tolerance",
+    "expected_decision": "auto_approve",
+    "expected_line_items": 6,
+    "expected_outcome": "clean_match",
+    "expected_po_number": "PO-2026-01023",
+    "expected_total": 39445.32,
+    "expected_vendor_name": "Miller-Carter Ltd"
+  },
+  "invoice_019.pdf": {
+    "applied_price_pct": 4.24,
+    "category": "price_variance_over_tolerance",
+    "expected_decision": "route_manager",
+    "expected_line_items": 8,
+    "expected_outcome": "price_variance",
+    "expected_po_number": "PO-2026-01029",
+    "expected_total": 63599.91,
+    "expected_vendor_name": "Jones, Reid and Ferguson and Sons"
+  },
+  "invoice_020.pdf": {
+    "applied_price_pct": 3.73,
+    "category": "price_variance_over_tolerance",
+    "expected_decision": "route_manager",
+    "expected_line_items": 2,
+    "expected_outcome": "price_variance",
+    "expected_po_number": "PO-2026-01030",
+    "expected_total": 22684.83,
+    "expected_vendor_name": "Hickman Ltd Ltd"
+  },
+  "invoice_021.pdf": {
+    "applied_price_pct": 4.33,
+    "category": "price_variance_over_tolerance",
+    "expected_decision": "route_manager",
+    "expected_line_items": 5,
+    "expected_outcome": "price_variance",
+    "expected_po_number": "PO-2026-01032",
+    "expected_total": 21111.2,
+    "expected_vendor_name": "Kennedy, Mueller and Aguirre and Sons"
+  },
+  "invoice_022.pdf": {
+    "category": "qty_short",
+    "expected_decision": "route_manager",
+    "expected_line_items": 7,
+    "expected_outcome": "qty_short",
+    "expected_po_number": "PO-2026-01033",
+    "expected_total": 85483.23,
+    "expected_vendor_name": "Dennis Inc PLC"
+  },
+  "invoice_023.pdf": {
+    "category": "qty_short",
+    "expected_decision": "route_manager",
+    "expected_line_items": 2,
+    "expected_outcome": "qty_short",
+    "expected_po_number": "PO-2026-01034",
+    "expected_total": 26531.4,
+    "expected_vendor_name": "Ryan, Burgess and Patterson PLC"
+  },
+  "invoice_024.pdf": {
+    "category": "qty_short",
+    "expected_decision": "route_manager",
+    "expected_line_items": 6,
+    "expected_outcome": "qty_short",
+    "expected_po_number": "PO-2026-01036",
+    "expected_total": 63262.59,
+    "expected_vendor_name": "Reid-Diaz LLC"
+  },
+  "invoice_025.pdf": {
+    "category": "missing_grn",
+    "expected_decision": "route_manager",
+    "expected_line_items": 7,
+    "expected_outcome": "missing_grn",
+    "expected_po_number": "PO-2026-01017",
+    "expected_total": 88313.4,
+    "expected_vendor_name": "Wolfe LLC LLC"
+  },
+  "invoice_026.pdf": {
+    "category": "missing_grn",
+    "expected_decision": "route_manager",
+    "expected_line_items": 7,
+    "expected_outcome": "missing_grn",
+    "expected_po_number": "PO-2026-01046",
+    "expected_total": 69802.63,
+    "expected_vendor_name": "Moore-Smith Ltd"
+  },
+  "invoice_027.pdf": {
+    "category": "missing_grn",
+    "expected_decision": "route_manager",
+    "expected_line_items": 2,
+    "expected_outcome": "missing_grn",
+    "expected_po_number": "PO-2026-01068",
+    "expected_total": 5963.75,
+    "expected_vendor_name": "Clark-Adams Ltd"
+  },
+  "invoice_028.pdf": {
+    "category": "unauthorized_vendor",
+    "expected_decision": "reject",
+    "expected_line_items": 3,
+    "expected_outcome": "unauthorized_vendor",
+    "expected_po_number": "PO-2026-92945",
+    "expected_total": 6420.67,
+    "expected_vendor_name": "Rodriguez, Figueroa and Sanchez and Sons"
+  },
+  "invoice_029.pdf": {
+    "category": "unauthorized_vendor",
+    "expected_decision": "reject",
+    "expected_line_items": 3,
+    "expected_outcome": "unauthorized_vendor",
+    "expected_po_number": "PO-2026-98111",
+    "expected_total": 11425.06,
+    "expected_vendor_name": "Garcia, Yang and Gardner PLC"
+  },
+  "invoice_030.pdf": {
+    "category": "missing_po",
+    "expected_decision": "reject",
+    "expected_line_items": 3,
+    "expected_outcome": "missing_po",
+    "expected_po_number": "PO-2026-88387",
+    "expected_total": 35980.92,
+    "expected_vendor_name": "Reid-Diaz LLC"
+  }
+}
